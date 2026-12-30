@@ -1,3 +1,11 @@
+# roo_threads 1.4.1
+
+- Upgraded `roo_time` to 2.2.2 in Bazel and raised the PlatformIO minimum to 2.2.2.
+- Updated Bazel to use `roo_testing` 3.0.0, which includes the bare-metal ISR emulation previously supplied by a Git override.
+- Updated ESP32, ESP32-C3, and ESP32-S3 emulation profiles to use the `IDF_VER` supplied by the selected `roo_testing` platform.
+
+---
+
 # roo_threads 1.4.0
 
 - Added `roo::isr_queue`, a fixed-capacity FIFO for interrupt records, and `roo::isr_event`, a single-consumer wake event with deadline-based waits. Both support ESP32 and Arduino-Pico FreeRTOS builds with static allocation, plus bare-metal RP2040 with Pico SDK 2.1 or later and the default alarm pool enabled.
